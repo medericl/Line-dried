@@ -1,0 +1,30 @@
+# Compilation (CMake et Makefile)
+build/
+out/
+project
+project.exe
+*.o
+*.a
+*.so
+*.d
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+compile_commands.json
+
+# Fichier cree par ImGui au lancement (position des fenetres)
+imgui.ini
+
+# Editeurs et IDE
+.vscode/
+.idea/
+.vs/
+.cache/
+*.swp
+*~
+
+# Systeme
+.DS_Store
+Thumbs.db
+recording.mp4
